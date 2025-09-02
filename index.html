@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica Evaluada - Aplicación de Técnicas de Ingeniería de Software</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+            background-color: #f4f4f4;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+        }
+        .section {
+            margin-bottom: 20px;
+            padding: 15px;
+            border-left: 4px solid #007acc;
+            background-color: #f9f9f9;
+        }
+        .integrante {
+            margin: 5px 0;
+            padding: 10px;
+            background-color: #e7f3ff;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        .integrante:hover {
+            background-color: #d0e7ff;
+        }
+        .perfil {
+            display: none;
+            margin-top: 10px;
+            padding: 15px;
+            background-color: #fff3cd;
+            border-radius: 4px;
+            border-left: 4px solid #ffc107;
+        }
+        .materia {
+            margin: 5px 0;
+            padding: 5px;
+            background-color: #f8f9fa;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Práctica Evaluada</h1>
+        
+        <div class="section">
+            <h2>📚 Nombre de la Materia</h2>
+            <p><strong>Nombre de la Materia:</strong> Aplicación de Técnicas de Ingeniería de Software</p>
+        </div>
+
+        <div class="section">
+            <h2>👥 Integrantes del Grupo</h2>
+            
+            <div class="integrante" onclick="mostrarPerfil('walter')">
+                <strong>Nombre:</strong> Walter Leonel Linares Martinez
+                <div id="perfil-walter" class="perfil">
+                    <h3>📊 Perfil del Estudiante</h3>
+                    <p><strong>Carnet:</strong> LM230653</p>
+                    <p><strong>Carrera:</strong> Ingeniería en Sistemas y Redes Informáticas</p>
+                    <p><strong>Email:</strong> walter.linares@example.com</p>
+                    
+                    <h4>📖 Materias Aprobadas:</h4>
+                    <div class="materia">• Programación I</div>
+                    <div class="materia">• Base de Datos I</div>
+                    <div class="materia">• Redes de Computadoras</div>
+                    <div class="materia">• Matemática Discreta</div>
+                    <div class="materia">• Sistemas Operativos</div>
+                </div>
+            </div>
+
+            <div class="integrante" onclick="mostrarPerfil('milton')">
+                <strong>Nombre:</strong> MILTON JOSUÉ RAMÍREZ GÓNGORA
+                <div id="perfil-milton" class="perfil">
+                    <h3>📊 Perfil del Estudiante</h3>
+                    <p><strong>Carnet:</strong> RG230789</p>
+                    <p><strong>Carrera:</strong> Ingeniería en Sistemas y Redes Informáticas</p>
+                    <p><strong>Email:</strong> milton.ramirez@example.com</p>
+                    
+                    <h4>📖 Materias Aprobadas:</h4>
+                    <div class="materia">• Programación II</div>
+                    <div class="materia">• Base de Datos II</div>
+                    <div class="materia">• Análisis de Sistemas</div>
+                    <div class="materia">• Cálculo Diferencial</div>
+                    <div class="materia">• Estructura de Datos</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>📋 Descripción de la Práctica</h2>
+            <p>Esta práctica evaluada tiene como objetivo demostrar los conocimientos adquiridos:</p>
+            <ul>
+                <li>Gestión con Git y GitHub</li>
+                <li>Creación y control de documentos HTML</li>
+                <li>Trabajo colaborativo en proyectos de desarrollo web</li>
+                <li>Implementación de buenas prácticas de programación</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>📅 Fecha de Entrega</h2>
+            <p><strong>Fecha:</strong> 1 de septiembre de 2025</p>
+        </div>
+    </div>
+
+    <script>
+        function mostrarPerfil(estudiante) {
+            // Ocultar todos los perfiles primero
+            document.querySelectorAll('.perfil').forEach(perfil => {
+                perfil.style.display = 'none';
+            });
+            
+            // Mostrar el perfil del estudiante seleccionado
+            const perfil = document.getElementById('perfil-' + estudiante);
+            if (perfil.style.display === 'block') {
+                perfil.style.display = 'none';
+            } else {
+                perfil.style.display = 'block';
+            }
+        }
+    </script>
+</body>
+</html>
